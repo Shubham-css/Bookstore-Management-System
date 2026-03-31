@@ -1,64 +1,146 @@
 # 📚 Bookstore Management System
 
-Welcome to my Bookstore Management System! 
-This is a beginner-friendly Django project that lets users register, log in, browse a list of books, view book details, and add books to a shopping cart using sessions. 
-The project is built from scratch with a clean DevOps setup using Docker and Jenkins.
+A beginner-friendly **Django-based Bookstore Management System** that allows users to browse books, view details, and manage a session-based shopping cart.
+The project also includes a **custom admin panel**, and is integrated with **Docker and Jenkins** for DevOps practice.
 
 ---
 
-## ✅ Project Features
+## 🚀 Features
 
-### 👨‍💻 User Features:
-- User Registration
-- User Login and Logout
-- View a list of all books
-- View book details
-- Add books to a shopping cart (using Django Sessions)
+### 👨‍💻 User Features
 
-### 🛠️ Admin Features:
-- Admin login
-- Admin can add, edit, and delete books
-- Manage book inventory
-- (Custom admin panel — not using Django Admin)
+* User Registration
+* User Login & Logout
+* View list of available books
+* View detailed book information
+* Add books to shopping cart (session-based)
 
-### 🔧 Technical Rules Followed:
-- ✅ Only **Class-Based Views** (CBV) are used  
-- ❌ No Function-Based Views (FBV)  
-- ❌ No Django Forms — All forms are manually created with HTML  
-- ✅ Sessions are used for cart logic  
-- ✅ DevOps setup done with Docker & Jenkins  
-- ✅ Project uses GitHub version control (manually pushed)  
-- ✅ No use of Django's built-in admin panel  
+### 🛠️ Admin Features
+
+* Custom Admin Login
+* Add new books
+* Edit existing books
+* Delete books
+* Manage book inventory
+* Fully custom admin panel (No Django Admin)
+
+---
+
+## ⚙️ Technical Implementation Rules
+
+* ✅ Only **Class-Based Views (CBV)** used
+* ❌ No Function-Based Views (FBV)
+* ❌ No Django Forms (manual HTML forms)
+* ✅ Session-based cart implementation
+* ✅ Custom admin panel (no Django admin)
+* ✅ Dockerized application
+* ✅ Jenkins CI/CD pipeline
 
 ---
 
 ## 🧰 Tech Stack
 
-- **Python** 3.13
-- **Django** 5.2
-- **HTML and CSS** (manual forms)
-- **Docker** and **Docker Compose**
-- **Jenkins** (for CI/CD pipeline)
-- **Git** + GitHub
+* **Backend:** Django 5.2
+* **Language:** Python 3.13
+* **Frontend:** HTML5, CSS3
+* **Database:** SQLite (default Django DB)
+* **Containerization:** Docker, Docker Compose
+* **CI/CD:** Jenkins
+* **Version Control:** Git, GitHub
 
 ---
 
-##  🗃️ Description of Key Files and Folders
+## 📂 Project Structure
 
-- **bookstore/**: Contains the core settings of the Django project.
-- **store/**: Contains the main logic of the bookstore app, including models, views, forms, and templates.
-- **templates/**: Holds shared HTML templates for different parts of the project.
-- **static/**: Stores static resources such as CSS, JavaScript, and images.
-- **Dockerfile**: Contains instructions to build the Docker image for the project.
-- **docker-compose.yml**: Manages multi-container Docker applications, ensuring smooth service orchestration.
-- **Jenkinsfile**: Contains the pipeline configuration for Jenkins CI/CD integration.
-- **manage.py**: Django's management tool to run commands for migrations, testing, and starting the server.
+```id="0txpdt"
+.
+├── bookstore/        # Django project settings
+├── store/            # Main bookstore application
+├── templates/        # HTML templates
+├── static/           # CSS, JS, Images
+├── Dockerfile
+├── docker-compose.yml
+├── Jenkinsfile
+├── manage.py
+└── requirements.txt
+```
 
 ---
 
-📝 Notes
-->🔒 CBV only, FBV strictly avoided
-->🛑 Django Forms not used
-->🛒 Cart handled using Sessions
-->🧰 DevOps setup complete with Docker & Jenkins
-->🧾 Created admin panel for managing books
+## ▶️ How to Run Locally
+
+### 1. Clone the repository
+
+```bash id="a2z9s7"
+git clone https://github.com/Shubham-css/Bookstore-Management-System.git
+```
+
+### 2. Navigate to project directory
+
+```bash id="5gkmrd"
+cd Bookstore-Management-System
+```
+
+### 3. Install dependencies
+
+```bash id="kwt5qg"
+pip install -r requirements.txt
+```
+
+### 4. Run migrations
+
+```bash id="o9hqvb"
+python manage.py migrate
+```
+
+### 5. Run development server
+
+```bash id="pb9k5g"
+python manage.py runserver
+```
+
+---
+
+## 🐳 Run with Docker
+
+```bash id="5rpd35"
+docker-compose up --build
+```
+
+---
+
+## 🧠 Key Highlights
+
+* Session-based shopping cart implementation
+* Custom admin panel without Django Admin
+* Class-Based Views only architecture
+* Manual HTML forms (no Django Forms)
+* Dockerized Django application
+* Jenkins CI/CD integration
+
+---
+
+## 🎯 Use Cases
+
+* Online bookstore systems
+* E-commerce learning project
+* Django CBV practice
+* DevOps integration practice
+
+---
+
+## 🔗 Repository Link
+
+https://github.com/Shubham-css/Bookstore-Management-System
+
+---
+
+## 👨‍💻 Author
+
+**Shubham**
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, consider giving it a ⭐ on GitHub!
