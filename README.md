@@ -137,7 +137,7 @@ https://github.com/Shubham-css/Bookstore-Management-System
 
 ## 👨‍💻 Author
 
-**Shubham**
+**Shubham Fulwani**
 
 ---
 
